@@ -62,7 +62,7 @@ button.addEventListener('click', () => {
 
         // Crear mensaje con fecha especial
         const dateMessage = document.createElement('div');
-        dateMessage.innerHTML = 'Juntos desde 18/10/2017 📅';
+        dateMessage.innerHTML = 'Juntos desde 18/10/2016 📅';
         dateMessage.style.fontSize = isMobile ? '1.2rem' : '1.5rem';
         dateMessage.style.opacity = '0';
         dateMessage.style.transition = 'all 1.5s ease 0.5s';
